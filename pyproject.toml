@@ -1,0 +1,26 @@
+@'
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "estudos"
+version = "0.1.0"
+description = "Organizador de estudos com repeticao espacada (SM-2)"
+requires-python = ">=3.13"
+dependencies = [
+    "typer",
+    "sqlalchemy>=2.0.52,<2.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+'@ | Set-Content -Encoding ascii pyproject.toml
