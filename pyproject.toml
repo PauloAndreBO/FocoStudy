@@ -17,6 +17,9 @@ dev = [
     "pytest",
 ]
 
+[project.scripts]
+estudos = "estudos.cli.main:app"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
