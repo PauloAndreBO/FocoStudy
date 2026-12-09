@@ -1,0 +1,28 @@
+@'
+# Ambiente virtual e segredos
+.venv/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Bancos de dados locais (dados reais nunca vao ao GitHub)
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor e sistema
+.vscode/
+.idea/
+Thumbs.db
+'@ | Set-Content -Encoding ascii .gitignore
