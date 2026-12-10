@@ -22,8 +22,6 @@ from estudos.database.repository import (
     record_review,
 )
 
-MAX_TOPIC_ID = 2**63 - 1  # largest integer SQLite can store
-
 app = typer.Typer(
     help="Organizador de estudos com repetição espaçada (algoritmo SM-2).",
     no_args_is_help=True,
@@ -129,7 +127,7 @@ def review_topic(
     topic_id: Annotated[
         int,
         typer.Argument(
-            min=1, max=MAX_TOPIC_ID, metavar="ID", help="ID do tópico (veja em 'estudos listar')."
+            min=1, metavar="ID", help="ID do tópico (veja em 'estudos listar')."
         ),
     ],
     quality: Annotated[
