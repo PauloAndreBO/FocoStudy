@@ -2,7 +2,7 @@
 
 Source: P. A. Wozniak, "Application of a computer to improve the results
 obtained in working with the SuperMemo method" (1990).
-https://www.supermemo.com/en/archives1990-2015/english/ol/sm2
+https://www-v1.supermemo.com/archives1990-2015/english/ol/sm2
 
 Simplifications and interpretation choices (see README):
 - Step 7 (repeat items scoring < 4 again on the same day) is not implemented.
