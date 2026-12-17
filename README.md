@@ -1,5 +1,9 @@
 # FocoStudy: organizador de estudos com repetição espaçada
 
+[![Testes](https://github.com/PauloAndreBO/FocoStudy/actions/workflows/tests.yml/badge.svg)](https://github.com/PauloAndreBO/FocoStudy/actions/workflows/tests.yml)
+![Python 3.13+](https://img.shields.io/badge/python-3.13%2B-blue)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
+
 CLI em Python que diz **o que você precisa revisar hoje**, calculando a próxima revisão de cada tópico com uma implementação do algoritmo **SM-2** (SuperMemo).
 
 ![Demonstração do comando estudos no terminal](docs/demo.gif)
